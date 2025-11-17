@@ -1,4 +1,4 @@
-[中文](./README.md) | English
+[中文](./README_zh.md) | English
 
 # FormulaCopier
 
@@ -6,16 +6,19 @@ This Tampermonkey script allows you to copy text and the original LaTeX formulas
 
 Tested and works on Google Chrome and Microsoft Edge.
 
-## v0.3 Update
+## Updates
 
-* Supported  [Wikipedia](https://www.wikipedia.org).
-* Fixed known bugs.
+- v0.5 Added support for copying formulas on [ChatGPT](https://chatgpt.com/).
+- v0.4 Added support for copying formulas on [OpenReview](https://openreview.net/).
+- v0.3 Added support for copying formulas on [Wikipedia](https://www.wikipedia.org/).
 
 ## Supported Websites
 
 * https://www.zhihu.com/*
 * https://zhuanlan.zhihu.com/p/*
-* https://wikipedia.org/*
+* https://*.wikipedia.org/\*
+* https://openreview.net/*
+* https://chatgpt.com/*
 
 ## Features
 

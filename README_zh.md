@@ -1,23 +1,26 @@
-[English](./README_EN.md) | 中文
+[English](./README.md) | 中文
 
 # FormulaCopier
 
-在某些网站（比如zhihu.com）复制内容时，如果出现被渲染的LeTeX公式，那么这个公式可能无法被复制.
+在某些网站（比如zhihu.com）复制内容时，如果出现被渲染的LaTeX公式，那么这个公式可能无法被复制.
 
 这个Tampermonkey脚本可以让你在这些网页上复制文本时，同时复制文本和原始LaTeX公式并为公式添加高亮。
 
 目前在Google Chrome和Microsoft Edge上测试可用。
 
-## v0.3更新
+## 更新
 
-* 新增支持Wikipedia公式复制。
-* 修复已知bug。
+- v0.5 新增支持[ChatGPT](https://chatgpt.com/)公式复制。
+- v0.4 新增支持[OpenReview](https://openreview.net/)公式复制。
+- v0.3 新增支持[Wikipedia](https://www.wikipedia.org/)公式复制。
 
 ## 支持网页
 
 * https://www.zhihu.com/*
 * https://zhuanlan.zhihu.com/p/*
-* https://\*.wikipedia.org/\*
+* https://*.wikipedia.org/\*
+* https://openreview.net/*
+* https://chatgpt.com/*
 
 ## 功能
 
